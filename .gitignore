@@ -1,0 +1,14 @@
+# Secrets (never commit)
+.env
+secret/
+
+# Local dev environment
+.envrc
+.venv/
+
+# Build artifacts
+frickgo
+apiprobe
+
+# OS
+.DS_Store
